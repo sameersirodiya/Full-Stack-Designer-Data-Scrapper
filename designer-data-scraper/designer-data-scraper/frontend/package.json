@@ -1,0 +1,24 @@
+{
+  "name": "designer-data-scraper-frontend",
+  "version": "1.1.0",
+  "main": "src/index.tsx",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.11.4",
+    "@emotion/styled": "^11.11.5",
+    "@mui/material": "^5.15.14",
+    "axios": "^1.6.7",
+    "chart.js": "^4.4.2",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "start": "echo \"Use your chosen React dev server (e.g., Vite or CRA)\" && exit 0"
+  }
+}
